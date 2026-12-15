@@ -4,10 +4,10 @@
     full_name: prasanna
   # vars_files:
   #   - course.yaml
-  vars_prompt:
-    - name: full_name
-      prompt: please enter your full_name
-      private: false
+  # vars_prompt:
+  #   - name: full_name
+  #     prompt: please enter your full_name
+  #     private: false
   tasks:
     - name: print vars_preference
       debug: 
