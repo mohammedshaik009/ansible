@@ -1,0 +1,6 @@
+- name: demo on variables
+  hosts: frontend
+  tasks:
+    - name: print information
+      debug:
+        msg: "Hi I am Leaning {{COURSE}}, trainer is {{TRAINER}} and duration is {{DURATION}} hours"
