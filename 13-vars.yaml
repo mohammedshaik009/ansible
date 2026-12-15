@@ -1,0 +1,16 @@
+- name: demo on vars_preference
+  tasks: frontend
+  vars:
+    full_name: prasanna
+  vars_files:
+    - course.yaml
+  vars_prompt:
+    - name: full_name
+      prompt: please enter your full_name
+      private: false
+  tasks:
+    - name: print vars_preference
+      vars:
+        full_name: nityareddy
+      debug: 
+        msg: "hi {{full_name}}"
