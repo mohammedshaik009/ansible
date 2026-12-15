@@ -1,5 +1,5 @@
 - name: demo on vars_preference
-  tasks: frontend
+  hosts: frontend
   vars:
     full_name: prasanna
   vars_files:
