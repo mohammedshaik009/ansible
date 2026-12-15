@@ -10,7 +10,5 @@
       private: false
   tasks:
     - name: print vars_preference
-      vars:
-        full_name: nityareddy
       debug: 
         msg: "hi {{full_name}}"
