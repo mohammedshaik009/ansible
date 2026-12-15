@@ -1,0 +1,9 @@
+- name: demo on variables
+  hosts: local
+  connection: local
+  vars_files:
+    - course.yaml
+  tasks:
+    - name: print information
+      debug:
+        msg: "Hi I am Leaning {{COURSE}}, trainer is {{TRAINER}} and duration is {{DURATION}} hours"
