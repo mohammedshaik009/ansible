@@ -3,4 +3,4 @@
   tasks:
     - name: print information
       debug:
-        msg: "Hi I am Leaning {{COURSE}}, trainer is {{TRAINER}} and duration is {{DURATION}} hours and common_value is {{common_value}}"
+        msg: "Hi I am Leaning {{COURSE}}, trainer is {{TRAINER}} and duration is {{DURATION}} hours and common_key is {{common_key}}"
