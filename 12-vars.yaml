@@ -3,4 +3,4 @@
   tasks:
     - name: print name
       debug:
-        msg: name is {{name}}
+        msg: my girlfriend is {{name}}
