@@ -1,0 +1,13 @@
+- name: demo on variables
+  hosts: local
+  connection: local
+  vars:
+    COURSE: Ansible
+    TRAINER: shivakumar
+    DURATION: 10HRS
+  tasks:
+    - name: print information
+      vars:
+        COURSE: "DevSecOps"
+      debug:
+        msg: "Hi I am Leaning {{COURSE}}, trainer is {{TRAINER}} and duration is {{DURATION}} hours"
