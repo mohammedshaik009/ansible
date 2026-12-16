@@ -1,11 +1,11 @@
-- name: install packages
+- name: install pacakges
   hosts: frontend
   become: yes
   tasks:
-    - name: install packages 
+    - name: install pacakges
       package:
         name: "{{item}}"
-        state: present 
+        state: present
       loop:
-        - nginx
         - mysql
+        - nginx
