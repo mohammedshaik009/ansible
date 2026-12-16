@@ -4,7 +4,8 @@
   become: yes
   tasks:
     - name: install packages 
-      package: item
+      package:
+      name: "{{item}}"
       state: present 
       loop:
         - nginx
