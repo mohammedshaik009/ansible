@@ -12,12 +12,12 @@
     more_details: # map
       months: "5"
       trainer: shivakumar
-    tasks:
-      - name: print information
-        debug:
-          msg: |
-            name: {{COURSE}}
-            duration : {{duration_in_hrs}}
-            is_it_live: {{is_love_sessions}}
-            topics: {{topics}}
-            more_details:
+  tasks:
+    - name: print information
+      debug:
+        msg: |
+          name: {{COURSE}}
+          duration : {{duration_in_hrs}}
+          is_it_live: {{is_love_sessions}}
+          topics: {{topics}}
+          more_details:
