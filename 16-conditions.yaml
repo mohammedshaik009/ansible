@@ -2,10 +2,10 @@
   hosts: local
   connection: local
   vars:
-    given_number: 6
+    live_sessions: 6
   
   tasks:
-    - name: print information
+    - name: is ansible more than 5 sessions
       debug:
-        msg: given number {{given_number}} 
-      when: given_number is > 5
+        msg: yes, Ansible took more than live_sessions
+      when: live_sessions > 5
