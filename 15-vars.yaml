@@ -10,7 +10,7 @@
       - shell
       - ansible
     more_details: # map
-      months: 5
+      months: "5"
       trainer: shivakumar
   tasks:
   - name:
