@@ -10,7 +10,7 @@
       - shell
       - ansible
     more_details: # map
-      months: "5"
+      months: "5" # months: "5" -> sring  months: 5 -> int
       trainer: shivakumar
   tasks:
   - name:
