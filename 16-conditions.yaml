@@ -5,7 +5,7 @@
     given_number: 6
   
   tasks:
-    - name: even
+    - name: print information
       debug:
-        msg: given number {{given_number}} is even
+        msg: given number {{given_number}} 
       when: given_number is > 5
