@@ -1,0 +1,17 @@
+- name: demo on conditons
+  hosts: local
+  connection: local
+  vars:
+    given_number: 7
+  
+  tasks:
+  - name: is even
+    debug:
+      msg: given_number is {{given_number}} even
+    when: given_number % 2 == 0
+    
+  - name: is odd
+    debug:
+      msg: given_number is {{given_number}} odd
+    when: given_number % 2 != 0
+    
