@@ -3,7 +3,8 @@
   vars:
     live_sessions: 6
   tasks:
-    - name: is ansible took 5 live_sessions
+    - name: is ansible took  5 live_sessions
       debug:
-        msg: yes, ansible took 5 live_sessions
+        msg: "yes, ansible took 5 live_sessions"
       when: live_sessions > 5
+
