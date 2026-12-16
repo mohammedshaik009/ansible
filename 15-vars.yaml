@@ -1,23 +1,24 @@
-- name: demo on data types
+- name: demo on data_types
   hosts: local
   connection: local
   vars:
-    COURSE: "DevSecOps with AIOps" # string
-    duration_in_hrs: 150 # int/number
-    is_live_sessions: true #bool
-    topics:
+    course: DevSecOps with AIOps #string
+    duration_in_hrs: 10 # int/number
+    is_live_sessions: true # bool
+    topics: # list
       - linux
       - shell
       - ansible
     more_details: # map
       months: "5"
       trainer: shivakumar
+  
   tasks:
     - name: print information
       debug:
         msg: |
-          name: {{COURSE}}
-          duration : {{duration_in_hrs}}
+          name: {{course}}
+          duration: {{duration_in_hrs}}
           is_it_live: {{is_live_sessions}}
           topics: {{topics}}
           more_details: {{more_details}}
