@@ -5,7 +5,7 @@
     - name: print loops
       debug:
         msg: hi {{item}}
-  loops:
-    - ramesh
-    - rahim
-    - john    
+      loop:
+        - ramesh
+        - rahim
+        - john
