@@ -5,7 +5,7 @@
     live_sessions: 6
   
   tasks:
-    - name: is ansible more than 5 live_sessions
+    - name: is ansible has 5 sessions
       debug:
-        msg: yes, ansible took more than 5 live sessions
+        msg: yes, Ansible took more than 5 sessions
       when: live_sessions > 5
