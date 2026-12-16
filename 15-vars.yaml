@@ -2,7 +2,7 @@
   hosts: local
   connection: local
   vars:
-    course: DevSecOps with AIOps #string
+    course: DevSecOps # sting
     duration_in_hrs: 10 # int/number
     is_live_sessions: true # bool
     topics: # list
@@ -10,15 +10,15 @@
       - shell
       - ansible
     more_details: # map
-      months: "5"
+      months: 5
       trainer: shivakumar
-  
   tasks:
-    - name: print information
-      debug:
-        msg: |
-          name: {{course}}
-          duration: {{duration_in_hrs}}
-          is_it_live: {{is_live_sessions}}
-          topics: {{topics}}
-          more_details: {{more_details}}
+  - name:
+    debug:
+      msg: | 
+        name: {{course}}
+        duration: {{duration_in_hrs}}
+        is_it_live: {{is_live_sessions}}
+        topics: {{topics}}
+        details: {{more_details}}
+
