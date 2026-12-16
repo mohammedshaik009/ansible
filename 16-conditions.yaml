@@ -1,5 +1,6 @@
 - name: demo on conditions
   hosts: local
+  connection: local
   vars:
     live_sessions: 6
   tasks:
