@@ -1,0 +1,10 @@
+- name: demo on loops
+  hosts: local
+  connection: local
+  tasks:
+    debug:
+      msg: hi {{item}} 
+  loops:
+    - ramesh
+    - rahim
+    - john
