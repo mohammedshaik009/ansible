@@ -1,0 +1,11 @@
+- name: install packages
+  hosts: local
+  connection: local
+  become: yes
+  tasks:
+    - name: install packages 
+      package:
+      state: present 
+      loop:
+        - nginx
+        - mysql
